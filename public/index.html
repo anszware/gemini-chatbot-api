@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chat Bot UI – WhatsApp Style</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" role="application" aria-label="Chat bot UI">
+    <div class="header">
+      <div class="avatar ai" aria-hidden="true">AI</div>
+      <div>
+        <div class="title">AI Assistant</div>
+        <div class="status">Siap membantu • Enkripsi percakapan</div>
+      </div>
+    </div>
+
+    <div id="timeline" class="timeline" aria-live="polite" aria-atomic="false">
+      <div class="group ai">
+        <div class="avatar ai" title="AI">AI</div>
+        <div>
+          <div class="bubble">Halo! Kirim pesan, gambar, audio, atau dokumen. Aku akan merespons lewat API 😉</div>
+          <div class="meta">AI • <span data-time></span></div>
+        </div>
+      </div>
+    </div>
+
+    <form id="composer" class="composer" autocomplete="off">
+      <div class="bar">
+        <button class="icon-btn" type="button" id="pickImage" title="Kirim Gambar">📷</button>
+        <input class="hidden" type="file" id="imageInput" accept="image/png,image/jpeg" multiple>
+
+        <button class="icon-btn" type="button" id="pickAudio" title="Kirim Audio">🎵</button>
+        <input class="hidden" type="file" id="audioInput" accept="audio/mp3" multiple>
+
+        <button class="icon-btn" type="button" id="pickDoc" title="Kirim Dokumen">📎</button>
+        <input class="hidden" type="file" id="docInput" accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.txt" multiple>
+
+        <div class="divider"></div>
+        <textarea id="text" placeholder="Tulis pesan… (Shift+Enter untuk baris baru)" rows="1"></textarea>
+      </div>
+      <button class="btn send" id="send" type="submit">Kirim ➤</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
